@@ -8,14 +8,21 @@
 ![Profile views](https://komarev.com/ghpvc/?username=david-kai-landes&label=Profile%20views&color=0e75b6&style=flat)
 ![Status](https://img.shields.io/badge/Open_to_Work-yes-brightgreen?style=flat-square&logo=github)
 
-## Software Developer
-👋 Hi! I'm David, a passionate software developer focused on crafting clean, effective, and cross-platform applications.
+## Tech Enthusiast
+👋 Hi! I'm David, a passionate tech enthusiast exploring the intersection of technology, artificial intelligence, and innovation.
 
 - 🔭 I’m currently working at [Moak Studio](https://www.moak.studio/)
 
+- 🤖 I'm passionate about artificial intelligence, automation, and emerging technologies.
+
+- 🌱 I'm always exploring new technologies, expanding my knowledge, and challenging myself to learn something new.
+
+- 💻 Technical background: JavaScript, React, React Native, TypeScript, Node.js, Firebase, SQL, and GraphQL.
+
+- 🧩 I enjoy solving complex problems and exploring practical applications of technology.
+
 - 📫 How to reach me davidkailandes@gmail.com
 
-- 💬 Ask me about JavaScript, ReactJs, React-Native, TypeScript, NodeJs, FireBase, SQL, GraphQL.
 
 ## Social Information
 <a href="https://www.linkedin.com/in/david-landes-/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/david-landes-" height="30" width="40" /></a>
