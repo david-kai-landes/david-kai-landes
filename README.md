@@ -2,10 +2,9 @@
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
 
-# 👨‍💻 David K Landes Martinez
-<p align="center">
+# <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&color=00F7FF&center=true&vCenter=true&repeat=false&width=900&height=70&lines=David+K+Landes+Martinez" alt="David K Landes Martinez" />
-</p>
+  </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1500&color=A5B5CD&center=true&vCenter=true&width=900&height=40&lines=Technology+%26+AI+Enthusiast;Curious+Mind+%7C+Lifelong+Learner;Exploring+AI%2C+Automation+%26+Innovation" alt="Technology and AI Enthusiast" />
