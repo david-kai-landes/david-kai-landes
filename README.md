@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Technology+%26+AI+Enthusiast;Curious+Mind+%7C+Lifelong+Learner;Exploring+Innovation%2C+Automation%2C+and+Emerging+Tech" />
+</p>
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
